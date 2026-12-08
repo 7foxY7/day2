@@ -1,0 +1,13 @@
+order_id,date,region,product,units,unit_price
+1001,2026-12-01,North,Book,2,10.50
+1002,2026-12-01,South,Pen,10,2.00
+1003,2026-12-02,North,Notebook,4,5.25
+1004,2026-12-02,West,Book,1,10.50
+1005,2026-12-03,South,Notebook,3,5.25
+1006,2026-12-03,North,Pen,8,2.00
+1007,2026-12-04,West,Notebook,5,5.25
+1008,2026-12-04,South,Book,3,10.50
+1009,2026-12-05,North,Book,4,10.50
+1010,2026-12-05,West,Pen,6,2.00
+1011,2026-12-06,South,Notebook,7,5.25
+1012,2026-12-06,North,Pen,12,2.00

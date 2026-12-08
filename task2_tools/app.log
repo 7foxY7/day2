@@ -1,0 +1,5 @@
+2026-12-07 14:00:01 INFO server started
+2026-12-07 14:00:02 ERROR database timeout
+2026-12-07 14:00:03 INFO request completed
+2026-12-07 14:00:04 ERROR invalid response
+2026-12-07 14:00:05 WARNING retry scheduled

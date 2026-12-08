@@ -1,0 +1,5 @@
+order_id,date,region,product,units,unit_price,revenue
+1001,2026-12-01,North,Book,2,10.50,21.00
+1003,2026-12-02,North,Notebook,4,5.25,21.00
+1009,2026-12-05,North,Book,4,10.50,42.00
+1012,2026-12-06,North,Pen,12,2.00,24.00

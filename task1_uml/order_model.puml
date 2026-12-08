@@ -1,0 +1,20 @@
+@startuml
+class Product {
+  +product_id: int
+  +name: str
+  +unit_price: Decimal
+}
+class OrderItem {
+  +product: Product
+  +quantity: int
+  +line_total: Decimal <<property>>
+}
+class Order {
+  +order_id: int
+  +items: list[OrderItem]
+  +add_item(item): None
+  +total: Decimal <<property>>
+}
+Order "1" *-- "0..*" OrderItem : composition
+OrderItem "*" --> "1" Product : refers to
+@enduml
